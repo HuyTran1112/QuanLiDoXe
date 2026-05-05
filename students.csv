@@ -1,0 +1,16 @@
+id,name,class_name,type,balance
+SV001,Nguyễn Văn An,K62-CNTT1,month,100000
+SV002,Trần Thị Bình,K62-CNTT2,day,20000
+SV003,Lê Hoàng Cường,K62-CNTT3,day,15000
+SV004,Phạm Minh Đức,K62-ATTT1,month,0
+SV005,Hoàng Thị Em,K62-ATTT2,day,50000
+SV006,Võ Thanh Phong,K63-KTPM1,month,150000
+SV007,Đặng Thùy Linh,K63-KTPM2,day,10000
+SV008,Bùi Quang Huy,K63-HTTT1,month,20000
+SV024,Trương Quang Sang,K66-KHMT2,month,100000
+SV025,Mai Thị Lan,K67-MMT1,day,15000
+SV026,Kiều Tuấn Kiệt,K67-MMT2,day,20000
+SV027,Hà Thúy Vy,K67-CNTT1,month,0
+SV028,Chu Tấn Phát,K67-CNTT2,day,60000
+SV029,Ninh Cẩm Thu,K67-CNTT3,day,5000
+SV030,Khúc Ngọc Sang,K67-ATTT1,month,80000
